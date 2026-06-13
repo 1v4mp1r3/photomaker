@@ -1,0 +1,54 @@
+project:
+  name: photomaker
+
+assets:
+  datasets_dir: assets/datasets
+  stickers_dir: assets/stickers
+  pics_dir: assets/pics
+  particles_dir: assets/particles
+
+output:
+  jpeg_quality: 95
+
+style:
+  brightness: 1.06
+  contrast: 1.16
+  saturation: 1.10
+  sharpness: 1.04
+  auto_color_grade: true
+  grade_strength: 0.34
+
+split_screen:
+  enabled: true
+  ratio: 0.52
+  source: random
+
+stickers:
+  enabled: true
+  max_count: 1
+  scale: 0.18
+  opacity: 0.92
+
+particles:
+  enabled: true
+  opacity: 0.34
+  blend_modes:
+    - multiply
+    - overlay
+    - screen
+    - soft_light
+  contrast: 1.18
+
+effects:
+  enabled: true
+  count: 5
+  opacity: 0.74
+  min_size: 0.08
+  max_size: 0.22
+
+look:
+  enabled: true
+  cool_tint: 0.18
+  bloom: 0.24
+  grain: 0.10
+  vignette: 0.18
